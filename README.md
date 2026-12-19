@@ -7,6 +7,8 @@ I build and test software where trust and correctness matter: proving which CI j
 ## Security work
 
 - **[Approval Autopsy — OIDC Lab](https://github.com/mathesonlj16-eng/approval-autopsy-oidc-lab)**: checks which GitHub Actions job is asking before a build or release can run. It has a threat model, offline verifier tests, CodeQL and OpenSSF Scorecard. Across three recorded runs, every attack case (replay, wrong audience, cross-role, swapped artifact) was refused.
+- **[Linux Detection Lab](https://github.com/mathesonlj16-eng/linux-detection-lab)**: runs Atomic Red Team techniques against auditd and eBPF telemetry with Sigma detection rules, then measures coverage. Caught 41 of 47 techniques; the misses and the reasons are written up and mapped to MITRE ATT&CK.
+- **[PLC Attack-and-Defence Lab](https://github.com/mathesonlj16-eng/plc-security-lab)**: a closed-loop ICS lab that simulates a factory tank controller — a Python soft PLC and the OpenPLC runtime running the same IEC 61131-3 program — attacks it over Modbus/TCP (reconnaissance, unauthorised commands, setpoint tampering, replay, flooding, low-and-slow drift), and scores three detectors against each. Every attack is mapped to MITRE ATT&CK for ICS, an independent safety interlock prevents the overflow attacks, and there were zero false alarms on a held-out normal run.
 - **[LLVM fix for Intel CET instructions (merged)](https://github.com/llvm/llvm-project/pull/245739)**: llvm-mca treated ENDBR, the branch-target marker used by Control-flow Enforcement Technology, as an expensive system instruction, so it overestimated the cost of hardened code by about 3.6x. The patch corrects how ENDBR is scheduled and adds tests across five x86 CPU models.
 
 ## Selected work
