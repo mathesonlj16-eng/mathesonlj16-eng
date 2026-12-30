@@ -1,6 +1,6 @@
 # Lucas Matheson
 
-**Security, systems and data** · BSc Computer Science, Minor in Data Analytics, Wilfrid Laurier University (January 2027) · Ontario, Canada
+**Security, systems and data** · BSc in Computer Science · Ontario, Canada
 
 I build and test software where trust and correctness matter: proving which CI job is asking before a release ships, measuring what compilers and GPUs actually do, and keeping data honest about what it can and can't show.
 
