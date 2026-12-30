@@ -28,7 +28,7 @@ I prefer small reproducible experiments, measurable results, and explicit limita
 
 ## Currently
 
-- Finishing my BSc in Computer Science, Minor in Data Analytics (January 2027)
+- Finishing my degree (January 2027)
 - Exploring compiler and GPU performance, AI infrastructure, and security while continuing full-stack development
 - Open to security, data and systems roles, including government and defence work that requires a security clearance
 
